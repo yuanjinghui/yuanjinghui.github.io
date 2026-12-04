@@ -18,12 +18,9 @@ My citation record and latest publication updates are available on [Google Schol
 
 ### 2026
 
-1. Luo, X., Xu, G., Saroj, A., **Yuan, J.**, Kadav, P., Shao, Y., and Wang, C. (2026). [Agentic Traffic Intelligence: Augmented Human-In-The-Loop Scenario Generation for Microscopic Traffic Simulation](https://doi.org/10.1016/j.ait.2026.100057). *Artificial Intelligence for Transportation*, 6, 100057.
-2. **Yuan, J.**, Li, W.\*, LaClair, T., Wang, C., Lim, H., Kadav, P., Berres, A., Xu, H., Ekti, A., Wang, H., Sanyal, J., and Zhang, G. (2025). Integrated Traffic Signal and Vehicle Speed Control for Improving Energy Efficiency and Reducing Congestion. *Nature Communications*. **Conditionally accepted.**
-
-### 2025
-
-1. Das, D., Han, X., Zhou, A., Hogue, D., Di Russo, M., **Yuan, J.**, Qiao, Z., Shen, S., Johnson, D., Stutenberg, K., Cook, A., Wang, C., Ma, J., and Liu, H. (2025). [Distributed Testing for Transportation Research: Real-Time Cloud-Based Co-Simulation of Heterogeneous Cooperative Driving Systems with V2X Communication](https://ieeexplore.ieee.org/document/11822078). *IEEE Transactions on Intelligent Transportation Systems*. **In press.**
+1. Das, D., Han, X., Zhou, A., Hogue, D., Di Russo, M., **Yuan, J.**, Qiao, Z., Shen, S., Johnson, D., Stutenberg, K., Cook, A., Wang, C., Ma, J., and Liu, H. (2026). [Distributed Testing for Transportation Research: Real-Time Cloud-Based Co-Simulation of Heterogeneous Cooperative Driving Systems with V2X Communication](https://ieeexplore.ieee.org/document/11822078). *IEEE Transactions on Intelligent Transportation Systems*.
+2. Luo, X., Xu, G., Saroj, A., **Yuan, J.**, Kadav, P., Shao, Y., and Wang, C. (2026). [Agentic Traffic Intelligence: Augmented Human-In-The-Loop Scenario Generation for Microscopic Traffic Simulation](https://doi.org/10.1016/j.ait.2026.100057). *Artificial Intelligence for Transportation*, 6, 100057.
+3. **Yuan, J.**, Li, W.\*, LaClair, T., Wang, C., Lim, H., Kadav, P., Berres, A., Xu, H., Ekti, A., Wang, H., Sanyal, J., and Zhang, G. (2025). Integrated Traffic Signal and Vehicle Speed Control for Improving Energy Efficiency and Reducing Congestion. *Nature Communications*. **Conditionally accepted.**
 
 ### 2024
 
