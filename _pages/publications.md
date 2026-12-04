@@ -23,7 +23,7 @@ My citation record and latest publication updates are available on [Google Schol
 
 ### 2025
 
-1. Das, D., Han, X., Zhou, A., Hogue, D., Di Russo, M., **Yuan, J.**, Qiao, Z., Shen, S., Johnson, D., Stutenberg, K., Cook, A., Wang, C., Ma, J., and Liu, H. (2025). Distributed Testing for Transportation Research: Real-Time Cloud-Based Co-Simulation of Heterogeneous Cooperative Driving Systems with V2X Communication. *IEEE Transactions on Intelligent Transportation Systems*. **In press.**
+1. Das, D., Han, X., Zhou, A., Hogue, D., Di Russo, M., **Yuan, J.**, Qiao, Z., Shen, S., Johnson, D., Stutenberg, K., Cook, A., Wang, C., Ma, J., and Liu, H. (2025). [Distributed Testing for Transportation Research: Real-Time Cloud-Based Co-Simulation of Heterogeneous Cooperative Driving Systems with V2X Communication](https://ieeexplore.ieee.org/document/11822078). *IEEE Transactions on Intelligent Transportation Systems*. **In press.**
 
 ### 2024
 
