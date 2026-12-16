@@ -10,7 +10,7 @@ author_profile: true
    *For U.S. Patent Nos. 12,673,678 and 12,741,640*
 2. **2026 BTSD Early Career Award**, Buildings and Transportation Science Division (BTSD), Oak Ridge National Laboratory, Aug 2026
 3. [2026 R&amp;D 100 Award Finalist](https://www.rdworldonline.com/rd-100-archive/?YEAR=2026), "Eco-VTrac: A Real-Time Energy Optimization System for Vehicles and Traffic Signals" (Principal Investigator), R&D World, Aug 2026
-4. Supplemental Performance Award (FY2023, FY2024, and FY2025), Oak Ridge National Laboratory, Aug 2023 - Nov 2025
+4. Supplemental Performance Awards (four consecutive years: 2023, 2024, 2025, and 2026), Oak Ridge National Laboratory, Aug 2023 - Dec 2026
 5. Best Poster Award, 19th IEEE International Conference on Mobile Ad-Hoc and Smart Systems (IEEE MASS 2022), Oct 2022
 6. DOE OTT Energy I-Corps Cohort 14, Entrepreneurial Lead of Team 171 Real-Twin, Mar 2022
 7. Best Paper Award (Second Place), China Journal of Highway and Transport, Dec 2019
